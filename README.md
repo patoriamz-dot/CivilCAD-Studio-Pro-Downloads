@@ -43,3 +43,16 @@ Engineered for **Kenyan & International Civil/Structural Workflows** (**KeNHA Ro
 ## Support & Commercial Licensing
 * **Developer:** Compunad Solutions (`patoriamz-dot`)
 * **Licensing & Custom Engineering Modules:** `muriatbetterdeals@gmail.com`
+
+---
+
+## Live Software Previews
+
+### 1. Septic Tank, Soakpit & Site Grading Suite
+![Septic Tank and Site Grading](assets/1_septic_grading.png)
+
+### 2. Multi-Domain Parametric Civil & Structural CAD (RC Box Culvert & 3D Model)
+![RC Box Culvert Parametric CAD](assets/2_box_culvert_cad.png)
+
+### 3. Multi-Span FEM Structural Analysis (SFD, BMD & Deflection)
+![FEM SFD BMD Deflection](assets/3_fem_lp_optimizer.png)
